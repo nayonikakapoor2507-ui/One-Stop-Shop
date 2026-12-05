@@ -1,0 +1,269 @@
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin: 1.5rem 0 0.5rem 0;
+    letter-spacing: -0.5px;
+}
+
+.homeAndAbout {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #1e293b;
+}
+
+.homeAndAbout a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 6px 14px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.homeAndAbout a:hover,
+.homeAndAbout a.active {
+    color: #ffffff;
+    background-color: #1e293b;
+}
+
+.image-row1,
+.image-row2,
+.image-row3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 36px;
+    max-width: 650px;
+    margin: 0 auto 36px auto;
+}
+
+.image-row1 img,
+.image-row2 img,
+.image-row3 img {
+    width: 140px;
+    height: 140px;
+    border-radius: 14px;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.image-row1 a:hover img,
+.image-row2 a:hover img,
+.image-row3 a:hover img {
+    transform: translateY(-6px) scale(1.04);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    background-color: #0f172a;
+    /* Deep navy / indigo */
+    color: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0 1.5rem 3rem 1.5rem;
+    line-height: 1.6;
+}
+
+
+
+.MYU-image {
+    object-fit: contain;
+    border: 3px solid #FFB71E;
+    background-color: #ffffff;
+    padding: 10px;
+
+}
+
+.googledocs-image {
+    object-fit: cover;
+    border: 3px solid #4285F4;
+    background-color: #ffffff;
+
+}
+
+.gmail-image {
+    object-fit: contain;
+    border: 3px solid #D93025;
+    background-color: #ffffff;
+    padding: 14px;
+
+}
+
+.walmart-image {
+    object-fit: cover;
+    border: 3px solid #FFC220;
+    background-color: #ffffff;
+
+}
+
+.amazon-image {
+    object-fit: contain;
+    border: 3px solid #FF9900;
+    background-color: #ffffff;
+    padding: 14px;
+
+}
+
+.netflix-image {
+    object-fit: cover;
+    border: 3px solid #E50914;
+    background-color: #000000;
+
+}
+
+.zybooks-image {
+    object-fit: cover;
+    border: 3px solid #F36F21;
+    background-color: #ffffff;
+}
+
+.googleCalender-image {
+    object-fit: contain;
+    border: 3px solid #4285F4;
+    background-color: #ffffff;
+    padding: 14px;
+
+}
+
+.umcLibrary-image {
+    object-fit: cover;
+    border: 3px solid #800000;
+    background-color: #ffffff;
+}
+
+/* About Me Page */
+.about-container {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1F2421;
+    line-height: 1.6;
+}
+
+.about-me {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.about-me h2 {
+    font-size: 2rem;
+    color: #1E2952;
+    /* Deep indigo / navy */
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #5A626A;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.about-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E0D8;
+    border-radius: 12px;
+    padding: 1.75rem;
+    box-shadow: 0 4px 12px rgba(30, 41, 82, 0.05);
+}
+
+.about-card h3 {
+    color: #1E2952;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.tech-section {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E0D8;
+    border-radius: 12px;
+    padding: 1.75rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.tech-section h3 {
+    color: #1E2952;
+    margin-top: 0;
+}
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.skill {
+    background-color: #F4F3EF;
+    /* Crisp beige/gray */
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.skill strong {
+    color: #1E2952;
+    font-size: 1.05rem;
+}
+
+.skill span {
+    font-size: 0.9rem;
+    color: #5A626A;
+}
+
+.cta-box {
+    background-color: #1E2952;
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.cta-box h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.cta-box p {
+    color: #D8DCE8;
+    max-width: 550px;
+    margin: 0 auto 1.25rem auto;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #1E2952;
+    padding: 0.7rem 1.4rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #F4F3EF;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #5A626A;
+    font-size: 0.9rem;
+}
